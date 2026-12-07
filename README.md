@@ -1,2 +1,2 @@
-# SP-NOZA
+# SPINOZA
 Edebiyat, bilim ve düşünce platformu...
